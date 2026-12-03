@@ -1,0 +1,135 @@
+[
+  {
+    "key": "470c31666344848d5498dbdbd9e3d56a310b0450adbcbd75fc1418e7ed546ded",
+    "board": "fictional-pilot",
+    "title": "Fictional engineer 1",
+    "workplace": "remote",
+    "reason": "explicit_workplace_type",
+    "sourceWorkplaceType": "Remote",
+    "sourceIsRemote": true,
+    "officeText": null,
+    "locationLabels": [
+      "US - Remote"
+    ],
+    "sourceAddress": {},
+    "remoteLocationEvidence": [
+      "US - Remote"
+    ],
+    "locationText": "This role is open to candidates based in the US",
+    "locationEvidenceStatus": "listed",
+    "salary": [
+      {
+        "tier": null,
+        "min": 90000,
+        "max": 110000,
+        "currency": "USD",
+        "period": "1 YEAR",
+        "sourceText": "USD 90,000 to 110,000 per year"
+      }
+    ],
+    "salarySourceText": null,
+    "jobUrl": "https://example.org/jobs/sample-1",
+    "applyUrl": "https://example.org/jobs/sample-1/apply",
+    "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/fictional-pilot?includeCompensation=true",
+    "publishedAt": null,
+    "capturedAt": "2026-12-02T12:00:00Z"
+  },
+  {
+    "key": "3fc9f4cc1386731a63659c500bcbac828e7afaac342508dca3e572ff9c94210d",
+    "board": "fictional-pilot",
+    "title": "Fictional engineer 2",
+    "workplace": "hybrid",
+    "reason": "explicit_workplace_type",
+    "sourceWorkplaceType": "Hybrid",
+    "sourceIsRemote": true,
+    "officeText": null,
+    "locationLabels": [
+      "Seattle"
+    ],
+    "sourceAddress": {},
+    "remoteLocationEvidence": [],
+    "locationText": null,
+    "locationEvidenceStatus": "unknown",
+    "salary": [],
+    "salarySourceText": null,
+    "jobUrl": "https://example.org/jobs/sample-2",
+    "applyUrl": "https://example.org/jobs/sample-2/apply",
+    "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/fictional-pilot?includeCompensation=true",
+    "publishedAt": null,
+    "capturedAt": "2026-12-02T12:00:00Z"
+  },
+  {
+    "key": "ff695e7def3c8ea7436ff6e5bfacbe471761a5db59e9ca12744cc375084aa31e",
+    "board": "fictional-pilot",
+    "title": "Fictional engineer 3",
+    "workplace": "unknown",
+    "reason": "office_language_conflicts_with_remote",
+    "sourceWorkplaceType": "Remote",
+    "sourceIsRemote": true,
+    "officeText": "is currently remote and is expected to transition to an in-office arrangement.",
+    "locationLabels": [
+      "Toronto - Remote"
+    ],
+    "sourceAddress": {},
+    "remoteLocationEvidence": [
+      "Toronto - Remote"
+    ],
+    "locationText": null,
+    "locationEvidenceStatus": "listed",
+    "salary": [],
+    "salarySourceText": null,
+    "jobUrl": "https://example.org/jobs/sample-3",
+    "applyUrl": "https://example.org/jobs/sample-3/apply",
+    "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/fictional-pilot?includeCompensation=true",
+    "publishedAt": null,
+    "capturedAt": "2026-12-02T12:00:00Z"
+  },
+  {
+    "key": "8f8805050ad2e1055fce70769c6a9c73d1130372f888ea8e598cd0b25cd590f8",
+    "board": "fictional-pilot",
+    "title": "Fictional engineer 4",
+    "workplace": "onsite",
+    "reason": "explicit_workplace_type",
+    "sourceWorkplaceType": "OnSite",
+    "sourceIsRemote": false,
+    "officeText": null,
+    "locationLabels": [
+      "Austin"
+    ],
+    "sourceAddress": {},
+    "remoteLocationEvidence": [],
+    "locationText": null,
+    "locationEvidenceStatus": "unknown",
+    "salary": [],
+    "salarySourceText": null,
+    "jobUrl": "https://example.org/jobs/sample-4",
+    "applyUrl": "https://example.org/jobs/sample-4/apply",
+    "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/fictional-pilot?includeCompensation=true",
+    "publishedAt": null,
+    "capturedAt": "2026-12-02T12:00:00Z"
+  },
+  {
+    "key": "cb5e7a3ab26ab81f2c5ddc3c95e4209c0def70bb495965c53cfcefdf30b1429f",
+    "board": "fictional-pilot",
+    "title": "Fictional engineer 5",
+    "workplace": "unknown",
+    "reason": "missing_or_unrecognized_workplace_type",
+    "sourceWorkplaceType": null,
+    "sourceIsRemote": true,
+    "officeText": null,
+    "locationLabels": [
+      "Europe"
+    ],
+    "sourceAddress": {},
+    "remoteLocationEvidence": [],
+    "locationText": null,
+    "locationEvidenceStatus": "unknown",
+    "salary": [],
+    "salarySourceText": null,
+    "jobUrl": "https://example.org/jobs/sample-5",
+    "applyUrl": "https://example.org/jobs/sample-5/apply",
+    "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/fictional-pilot?includeCompensation=true",
+    "publishedAt": null,
+    "capturedAt": "2026-12-02T12:00:00Z"
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "jobs": [
+    {
+      "title": "Fictional engineer 1",
+      "location": "US - Remote",
+      "descriptionPlain": "This role is open to candidates based in the US.",
+      "isRemote": true,
+      "isListed": true,
+      "jobUrl": "https://example.org/jobs/sample-1",
+      "applyUrl": "https://example.org/jobs/sample-1/apply",
+      "workplaceType": "Remote",
+      "compensation": {
+        "summaryComponents": [
+          {
+            "compensationType": "Salary",
+            "minValue": 90000,
+            "maxValue": 110000,
+            "currencyCode": "USD",
+            "interval": "1 YEAR",
+            "summary": "USD 90,000 to 110,000 per year"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Fictional engineer 2",
+      "location": "Seattle",
+      "descriptionPlain": "Plan on three office days each week.",
+      "isRemote": true,
+      "isListed": true,
+      "jobUrl": "https://example.org/jobs/sample-2",
+      "applyUrl": "https://example.org/jobs/sample-2/apply",
+      "workplaceType": "Hybrid"
+    },
+    {
+      "title": "Fictional engineer 3",
+      "location": "Toronto - Remote",
+      "descriptionPlain": "This role is currently remote and is expected to transition to an in-office arrangement.",
+      "isRemote": true,
+      "isListed": true,
+      "jobUrl": "https://example.org/jobs/sample-3",
+      "applyUrl": "https://example.org/jobs/sample-3/apply",
+      "workplaceType": "Remote"
+    },
+    {
+      "title": "Fictional engineer 4",
+      "location": "Austin",
+      "descriptionPlain": "This role works on site.",
+      "isRemote": false,
+      "isListed": true,
+      "jobUrl": "https://example.org/jobs/sample-4",
+      "applyUrl": "https://example.org/jobs/sample-4/apply",
+      "workplaceType": "OnSite"
+    },
+    {
+      "title": "Fictional engineer 5",
+      "location": "Europe",
+      "descriptionPlain": "",
+      "isRemote": true,
+      "isListed": true,
+      "jobUrl": "https://example.org/jobs/sample-5",
+      "applyUrl": "https://example.org/jobs/sample-5/apply"
+    }
+  ]
+}

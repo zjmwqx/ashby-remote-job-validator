@@ -1,0 +1,34 @@
+name: Job-board operator pilot
+description: Give feedback on the remote-job import preview.
+title: "[Pilot] Remote-feed import feedback"
+body:
+  - type: markdown
+    attributes:
+      value: This is a public issue. Please omit private board URLs, credentials, personal details and unpublished data. You can answer using a fictional example.
+  - type: dropdown
+    id: role
+    attributes:
+      label: Which workflow did you try?
+      options:
+        - Import into a job board I operate
+        - Maintain a jobs integration for another operator
+        - Evaluate an integration or a sample
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: What did you compare?
+      description: How many postings did you check, and where did the import decision help or need a correction?
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Would a hosted version fit at US$4 per 1,000 delivered records?
+      options:
+        - I would try a paid run
+        - I need a change before I could pay
+        - I prefer the free local version
+    validations:
+      required: true
