@@ -13,7 +13,7 @@ def count_fields(board):
     for job in board["jobs"]:
         if not isinstance(job, dict):
             raise ValueError("Each job must be an object.")
-        if job.get("isListed") is False:
+        if job.get("isListed") is not True:
             continue
         totals["listed_jobs"] += 1
         workplace = job.get("workplaceType")

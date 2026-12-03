@@ -13,7 +13,7 @@ In a December 2, 2026 Pacific snapshot of the OpenAI, Linear, Ramp and Notion bo
 
 ### Try it on your board
 
-Download the [free field checker](check_fields.py) and an Ashby JSON export you are allowed to process. Run it locally with Python 3.10 or later. It counts discrepancies between the two structured fields so you can estimate the review workload for your own feed.
+Download the [free field checker](check_fields.py) and an Ashby JSON export you are allowed to process. Run it locally with Python 3.10 or later. It counts discrepancies between the two structured fields on explicitly listed jobs so you can estimate the review workload for your own feed. For authorized cross-company aggregation, employers can opt in to an [Ashby partner job feed](https://developers.ashbyhq.com/docs/dedicated-partner-job-feeds).
 
 ```sh
 python check_fields.py board.json
